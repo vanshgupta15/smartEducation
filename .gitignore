@@ -1,0 +1,13 @@
+node_modules/
+.env
+dist/
+build/
+*.log
+__pycache__/
+.venv/
+videos/
+videos2/
+audios/
+*.mp4
+*.mp3
+*.joblib
