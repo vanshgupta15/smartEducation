@@ -1,8 +1,8 @@
 I am teaching Software Engineering Here are video subtitle  chunks containing video title, video number,start time in second, end time in seconds, the text at that: 
 
-{"title":{"523":"videoplayback (3)","530":"videoplayback (3)","509":"videoplayback (2)","508":"videoplayback (2)","712":"videoplayback (4)"},"number":{"523":"3","530":"3","509":"2","508":"2","712":"4"},"text":{"523":" In this video, I am going to explain what is classical waterfall model","530":" Here classical waterfall model came in 1970s, it is a very old model.","509":" The most important is the waterfall model","508":" Like we are the waterfall model","712":" and there are new models also, in conventional models like waterfall model"},"start":{"523":2.0,"530":26.0,"509":692.0,"508":690.0,"712":281.0},"end":{"523":6.0,"530":32.0,"509":694.0,"508":692.0,"712":285.0}}
+[{"title":"videoplayback (2)","number":"2","text":" What is SDLC?","start":4.0,"end":5.0},{"title":"videoplayback (4)","number":"4","text":" questions are written on SDLC","start":671.0,"end":673.0},{"title":"videoplayback (2)","number":"2","text":" This is actually called the SDLC software development life cycle","start":681.0,"end":685.0},{"title":"videoplayback (4)","number":"4","text":" this SDLC actually tells the basic steps","start":390.0,"end":393.0},{"title":"videoplayback (4)","number":"4","text":" or there is DFD, class diagrams","start":577.0,"end":579.0}]
 ----------------------------------------------
-b v
-what is classical waterfall model
-User asked this question related to the video chunks, you have to answer where and how much content is taught where video(in which video and at waht timestamp) and guide the user to go to that particular video. If user asked the unrealated question, tell him that you can only answer questions related to the course
+
+where is SDLC
+User asked this question related to the video chunks, you have to answer in a human way(dont mention the above format, its just for you) where and how much content is taught where video(in which video and at waht timestamp) and guide the user to go to that particular video. If user asked the unrealated question, tell him that you can only answer questions related to the course
 

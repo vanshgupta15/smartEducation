@@ -22,6 +22,24 @@ def create_embedding(text_list):
 
 df = joblib.load('embeddings.joblib')
 
+def inference(prompt):
+    r = requests.post(
+        "http://localhost:11434/api/generate",
+        json={
+            "model": "llama3.2",
+            "prompt": prompt,
+            "stream": False
+        }
+    )
+
+    response = r.json()
+    print(response)
+
+    return response
+    
+    
+    
+
 incoming_query = input("Ask a question: ")
 question_embedding= create_embedding([incoming_query])
 # print(question_embedding)
@@ -45,17 +63,22 @@ new_df = df.loc[max_ind]
 
 prompt = f'''I am teaching Software Engineering Here are video subtitle  chunks containing video title, video number,start time in second, end time in seconds, the text at that: 
 
-{new_df[["title", "number","text", "start", "end"]].to_json()}
+{new_df[["title", "number","text", "start", "end"]].to_json(orient = "records")}
 ----------------------------------------------
 
 {incoming_query}
-User asked this question related to the video chunks, you have to answer where and how much content is taught where video(in which video and at waht timestamp) and guide the user to go to that particular video. If user asked the unrealated question, tell him that you can only answer questions related to the course
+User asked this question related to the video chunks, you have to answer in a human way(dont mention the above format, its just for you) where and how much content is taught where video(in which video and at waht timestamp) and guide the user to go to that particular video. If user asked the unrealated question, tell him that you can only answer questions related to the course
 
 '''
 
 
 with open("prompt.txt", "w") as f:
     f.write(prompt)
+response = inference(prompt)["response"]
+print(response)
+
+with open("response.txt", "w") as f:
+    f.write(response)
 
 # for index, item in new_df.iterrows():
 #     print(index, item["title"], item["number"], item["text"], item["start"], item["end"])
