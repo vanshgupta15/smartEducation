@@ -33,7 +33,7 @@ def create_embedding(text_list):
     return data["embeddings"]
 
 
-jsons = os.listdir("jsons")
+jsons = os.listdir("newjsons")
 
 my_dicts = []
 chunk_id = 0
@@ -42,7 +42,7 @@ BATCH_SIZE = 100
 
 for json_file in jsons:
 
-    with open(f"jsons/{json_file}", encoding="utf-8") as f:
+    with open(f"newjsons/{json_file}", encoding="utf-8") as f:
         content = json.load(f)
 
     print(f"\nCreating Embeddings for {json_file}")
@@ -85,23 +85,16 @@ df = pd.DataFrame.from_records(my_dicts)
 # print(df)
 #save this dataframe
 joblib.dump(df, "embeddings.joblib")
-incoming_query = input("Ask a question: ")
-question_embedding= create_embedding([incoming_query])
-# print(question_embedding)
-# a = create_embedding(["Cat sat on the mat", "sinjita dances on a mat"])
-# print(a)
+# incoming_query = input("Ask a question: ")
+# question_embedding= create_embedding([incoming_query])
 
-
-# find similarities of question_embedding with other embedding
-# print(np.vstack(df['embedding'].values))
-# print(np.vstack(df['embedding']).shape)
-similarities = cosine_similarity(
-    np.vstack(df['embedding'].values),
-    question_embedding
-).flatten()
-print(similarities)
-top_results = 3
-max_ind = similarities.argsort()[::-1][0:top_results]
-print(max_ind)
-new_df = df.loc[max_ind]
-print(new_df[["title", "number", "text"]])
+# similarities = cosine_similarity(
+#     np.vstack(df['embedding'].values),
+#     question_embedding
+# ).flatten()
+# print(similarities)
+# top_results = 3
+# max_ind = similarities.argsort()[::-1][0:top_results]
+# print(max_ind)
+# new_df = df.loc[max_ind]
+# print(new_df[["title", "number", "text"]])

@@ -1,0 +1,481 @@
+{
+    "chunks": [
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 0.0,
+            "end": 9.0,
+            "text": " Dear students, Welcome to Gate Smashers  In this video, I am going to explain  What is SDLC?  That is Software Development Life Cycle  If we talk about this topic"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 9.0,
+            "end": 21.0,
+            "text": " or even if we talk about software engineering  There is a lot of demand for this subject  I mean, we get a lot of comments  We also get a lot of mails that start this subject  But personally, if I tell you this genuinely"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 21.0,
+            "end": 34.0,
+            "text": " I didn't start this subject because  I have never read this subject from my heart  Whenever we used to read this subject in B.Tech  or whenever we read this to pass this subject  Because we always felt that this is a theory"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 34.0,
+            "end": 44.0,
+            "text": " Let's just ignore this theory  Sometimes, what is the importance of this in real life?  Where is it used?  What is its purpose?  I have never seen this, I have never felt this"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 44.0,
+            "end": 56.0,
+            "text": " But now if I talk about this  Now I can tell you that yes  Actually, I am telling you from my own experience  That this subject is very important  If I give an example of this in real life"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 56.0,
+            "end": 69.0,
+            "text": " So when we start a startup  or go into entrepreneurship  Then we actually find out that  This theory is very important  We actually complete it in phases"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 69.0,
+            "end": 79.0,
+            "text": " And all these points  That's why I will tell you from my own experience  By relating it to real life examples  So that you don't find it boring  You should know that"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 79.0,
+            "end": 87.0,
+            "text": " Yes, this is actually important  The theory we read  This is actually important  So I am telling you this  First of all, we will talk about"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 87.0,
+            "end": 97.0,
+            "text": " Software Development Life Cycle  Because the basic syllabus of this  What is software engineering?  I have already made a video on this  So this is the first topic that comes"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 97.0,
+            "end": 108.0,
+            "text": " Its importance is software development life cycle  In which we talk about cycle  Cycle means we have different phases  Through those phases  What are we doing to a software?"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 108.0,
+            "end": 121.0,
+            "text": " Developing  And to develop the software  So why is this cycle needed in a systematic way?  Because the customer  He is investing his time and money"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 121.0,
+            "end": 133.0,
+            "text": " And the company that is providing him service  He has to make his name somewhere  So that he gets multiple projects  So somewhere the customer's requirement  We have to satisfy it properly"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 133.0,
+            "end": 144.0,
+            "text": " What do we have to do properly?  Have to implement  And my cost should also be generated  I have to work inside the frame  So when we have to do all these things"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 144.0,
+            "end": 155.0,
+            "text": " In real life  We need a systematic approach  That is actually a software development life cycle  So here we have two entities  One is the customer"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 155.0,
+            "end": 163.0,
+            "text": " Means there are two people  One customer and one is the service provider  Customer means one can also be  Multiple can also be  In such a service provider"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 163.0,
+            "end": 170.0,
+            "text": " Obviously there is a big team  It can also be a small team  That depends  But if we expect a general  Then it becomes a customer"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 170.0,
+            "end": 181.0,
+            "text": " And a service provider  So here like we are making our platform  So here we are a kind of customer  And the company with which we have tied up  That is the service provider"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 181.0,
+            "end": 189.0,
+            "text": " So what is the first phase we have?  Planning phase  Planning phase means  When it is the initial time  When we have an idea in mind"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 189.0,
+            "end": 199.0,
+            "text": " That we are doing this work  We got this unique idea  We implemented that idea in the market  Like if we talk about YouTube  Our channel has become very famous"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 199.0,
+            "end": 211.0,
+            "text": " Now we want through that channel  We can provide many good courses to the students  And it is not that now one thing  Like if I talk about myself  So I can't do everything myself"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 211.0,
+            "end": 221.0,
+            "text": " Because we have a constraint on quality here  That we have to give the best quality  So I can't teach everything alone  I have to bring multiple instructors  I have to do each and everything"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 221.0,
+            "end": 229.0,
+            "text": " So there is a planning phase somewhere  That in the planning phase  I need all these things  I need a dashboard like this  Login like this"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 229.0,
+            "end": 238.0,
+            "text": " How the student gets content in it  How to get PDFs  How to get video lectures  How to give quizzes  So how should this landing page be"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 238.0,
+            "end": 248.0,
+            "text": " This comes to our mind  That this is my planning  Now along with that planning  I also know how much cost I can give  How much time I have"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 248.0,
+            "end": 257.0,
+            "text": " Means in that I have kept my idea in my mind  Now what will I do?  I will call  Or I am obviously online  Now a days on social media"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 257.0,
+            "end": 265.0,
+            "text": " In many places  Marketing is also available somewhere  So I can put somewhere there  That these things are my requirement  So tell me brother"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 265.0,
+            "end": 274.0,
+            "text": " Who has such a company  Or if a person is working on it, then tell me  So means multiple service providers  Obviously they will pitch me  They will call me"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 274.0,
+            "end": 284.0,
+            "text": " So there will be the first phase planning  And then what will they do?  I will ask them for quotations etc.  Yes tell me how much cost will it take  I will tell them all these things"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 284.0,
+            "end": 296.0,
+            "text": " So here you can say verbally  That communication will run here  Informal or formal kind of communication can run  It depends that if it is a very big project  Then obviously formal will be more"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 296.0,
+            "end": 309.0,
+            "text": " If it is a limited or small project  Then informal kind of communication can also run  And after that when I told everything  Then comes the phase of defining or analysis  Now the idea came in the mind of the person"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 309.0,
+            "end": 321.0,
+            "text": " The idea came in the mind of the service provider  That this is the requirement of the customer  Now he will share that requirement with his team  After sharing with the team  He will put an estimation"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 321.0,
+            "end": 333.0,
+            "text": " That I will keep this much cost or this much price  I will have to put so much staff  The estimation work that comes  Kokomo, line of code, function point  All that funda comes at this point"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 333.0,
+            "end": 339.0,
+            "text": " That he will do all the analysis  On the basis of that analysis  He will tell that my cost is this much  I will take so many charges  I will take so much time"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 339.0,
+            "end": 349.0,
+            "text": " Then the customer will tell  That I can give this much money  Or I have to work in this much time  So he will do the negotiation somewhere  Now after doing this negotiation"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 349.0,
+            "end": 362.0,
+            "text": " Here comes your proper documentation  That is called your SRS document  It comes here in this phase  When they have a conversation  Verbal communication and all this happened"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 362.0,
+            "end": 373.0,
+            "text": " But at the end I want in return  So in return we got him a formal document  That these will be the modules  Each and everything he told  But it does not mean that"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 373.0,
+            "end": 384.0,
+            "text": " The customer's work is over here  Now the customer can't do any other changes  The customer can make changes later  But what happens is that  The customer tells something first"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 384.0,
+            "end": 392.0,
+            "text": " And then he keeps doing those changes again and again  So somewhere in this loop  Will be stuck  Here only the customer and service provider  Will be stuck"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 392.0,
+            "end": 402.0,
+            "text": " So somewhere 70% you can say  60 to 70% idea you deliver  It got stuck in his mind  Now you have to add any changes in it  You have to make changes"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 402.0,
+            "end": 414.0,
+            "text": " You have to do it according to the time  So this SRS document work is done  After that comes the designing phase  What do we have in the designing phase?  Now there is no major role of the customer in this"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 414.0,
+            "end": 424.0,
+            "text": " The major role of the service provider is  In the designing phase, your cohesion coupling comes  What are the functions  How are the modules  What cohesion and coupling will be in between them"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 424.0,
+            "end": 439.0,
+            "text": " Apart from this, if we talk about DFDs etc  If you make any project in your university college  Then you must have used DFDs, UML somewhere  So it comes in the designing phase  Now if I talk about the real life example in the designing phase"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 439.0,
+            "end": 449.0,
+            "text": " You will get a lot in theory  If I talk about real life examples  So somewhere there can also be  That you can tell the design at your end  That I want this designing"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 449.0,
+            "end": 459.0,
+            "text": " I want this front end, I want this landing page  You told each and everything  Maybe you took 3-4 different websites  You told them that  Yes, I need this kind of work"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 459.0,
+            "end": 469.0,
+            "text": " You can bring a little more advancement in this  Similarly, the service provider also told you  That we will design in this way  These are the phases  Each and everything came in the designing phase"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 469.0,
+            "end": 479.0,
+            "text": " Now this designing phase  It helps who?  Coding and implementation part  Because it is not like that  The SRS document that was talked about directly"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 479.0,
+            "end": 491.0,
+            "text": " They started coding it  In the designing phase, a whole layout is prepared  That I have to make things in this way  And these are my platforms  Each and everything"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 491.0,
+            "end": 501.0,
+            "text": " They made a layout in the designing phase  Like before making a house, we make a map  From the architect, that comes in the designing phase  Or if we talk about DBMS  Like ER modeling"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 501.0,
+            "end": 512.0,
+            "text": " So it comes in the designing phase  Now what we will do later  We will put it in the implementation phase  We will put it in the coding phase  Which technology are you using on the backend"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 512.0,
+            "end": 522.0,
+            "text": " Which language are you using  All this comes here  So according to the service provider  Using the latest technology  Somewhere or the other"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 522.0,
+            "end": 533.0,
+            "text": " This coding and implementation part will be done  Then testing  Very important phase  Because whatever your project is  It's not like the project is deployed"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 533.0,
+            "end": 545.0,
+            "text": " We launched it in the market  So it will be hit  And whatever we want, everything will be running  No, when the product actually comes in the market  Then it is actually found"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 545.0,
+            "end": 557.0,
+            "text": " What is the problem in it  Because when it comes in the hands of the customer  And the customer will give it to his users  So users tell on a daily basis  That actually these changes are right"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 557.0,
+            "end": 567.0,
+            "text": " This thing is missed in it  So somewhere the testing phase  There is a lot of testing  Unit testing, integration testing  So there are different levels"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 567.0,
+            "end": 577.0,
+            "text": " So apart from this, system testing, alpha beta  If we talk about the types of testing  Then white box testing comes  So these different things come here  Then if we talk about deployment"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 577.0,
+            "end": 589.0,
+            "text": " Okay, your product is delivered  Testing will be done  It was deployed properly  And along with that, you also get maintenance somewhere  In maintenance, technical support comes"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 589.0,
+            "end": 599.0,
+            "text": " If I talk about the real life example  So they give you like technical support  They give you 3 months time  After delivering, they will give you the whole demo  That it works like this"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 599.0,
+            "end": 610.0,
+            "text": " You tell your users how to log in  Each and everything will tell you  And they will also give 3-4 months time  Whatever changes you have to make in these 3-4 months  You do it"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 610.0,
+            "end": 620.0,
+            "text": " And after that if you have to do something  Then somewhere on the basis of that  There are some charges  Those charges can be on a yearly basis  It can also be on a monthly basis"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 620.0,
+            "end": 632.0,
+            "text": " So the maintenance fund comes  Then what happens in actual  This whole cycle is complete  So if we talk here  So if you ask anywhere"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 632.0,
+            "end": 642.0,
+            "text": " Whether in college, university exam  Somewhere in the interview  So I am actually feeling from my experience  That yes, in real life  It is really important"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 642.0,
+            "end": 653.0,
+            "text": " Because we think this is the part of the theory  Maybe you still think this is the part of the theory  But later on when you  In a way, you will work in a software company  Or as a startup or entrepreneur"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 653.0,
+            "end": 669.0,
+            "text": " You will feel then  That this thing is very important  It tells you how to work in a systematic way  Or how to get your employees to work  Or the company with which you have tied up"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 669.0,
+            "end": 685.0,
+            "text": " How to give them input  How to keep meetings with them  How to properly develop your platform, website, app, each and everything  So this whole fund  This is actually called the SDLC software development life cycle"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 685.0,
+            "end": 696.0,
+            "text": " Now if we talk about it from old times  Many different models come  Like we are the waterfall model  The most important is the waterfall model  Which also has iterative waterfall"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 696.0,
+            "end": 708.0,
+            "text": " Or if we talk about your traditional waterfall model  Or there is a prototype  There is a spiral model, there is a rad  There is a V model  There is agile, latest technology"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 708.0,
+            "end": 720.0,
+            "text": " Many different models come in it  Again that is also a theoretical part  But I am telling you the scenario  How do we implement it  How is its importance in real life"
+        },
+        {
+            "number": "2",
+            "title": "videoplayback (2)",
+            "start": 720.0,
+            "end": 722.0,
+            "text": " Thank you"
+        }
+    ],
+    "text": " Dear students, Welcome to Gate Smashers In this video, I am going to explain What is SDLC? That is Software Development Life Cycle If we talk about this topic or even if we talk about software engineering There is a lot of demand for this subject I mean, we get a lot of comments We also get a lot of mails that start this subject But personally, if I tell you this genuinely I didn't start this subject because I have never read this subject from my heart Whenever we used to read this subject in B.Tech or whenever we read this to pass this subject Because we always felt that this is a theory Let's just ignore this theory Sometimes, what is the importance of this in real life? Where is it used? What is its purpose? I have never seen this, I have never felt this But now if I talk about this Now I can tell you that yes Actually, I am telling you from my own experience That this subject is very important If I give an example of this in real life So when we start a startup or go into entrepreneurship Then we actually find out that This theory is very important We actually complete it in phases And all these points That's why I will tell you from my own experience By relating it to real life examples So that you don't find it boring You should know that Yes, this is actually important The theory we read This is actually important So I am telling you this First of all, we will talk about Software Development Life Cycle Because the basic syllabus of this What is software engineering? I have already made a video on this So this is the first topic that comes Its importance is software development life cycle In which we talk about cycle Cycle means we have different phases Through those phases What are we doing to a software? Developing And to develop the software So why is this cycle needed in a systematic way? Because the customer He is investing his time and money And the company that is providing him service He has to make his name somewhere So that he gets multiple projects So somewhere the customer's requirement We have to satisfy it properly What do we have to do properly? Have to implement And my cost should also be generated I have to work inside the frame So when we have to do all these things In real life We need a systematic approach That is actually a software development life cycle So here we have two entities One is the customer Means there are two people One customer and one is the service provider Customer means one can also be Multiple can also be In such a service provider Obviously there is a big team It can also be a small team That depends But if we expect a general Then it becomes a customer And a service provider So here like we are making our platform So here we are a kind of customer And the company with which we have tied up That is the service provider So what is the first phase we have? Planning phase Planning phase means When it is the initial time When we have an idea in mind That we are doing this work We got this unique idea We implemented that idea in the market Like if we talk about YouTube Our channel has become very famous Now we want through that channel We can provide many good courses to the students And it is not that now one thing Like if I talk about myself So I can't do everything myself Because we have a constraint on quality here That we have to give the best quality So I can't teach everything alone I have to bring multiple instructors I have to do each and everything So there is a planning phase somewhere That in the planning phase I need all these things I need a dashboard like this Login like this How the student gets content in it How to get PDFs How to get video lectures How to give quizzes So how should this landing page be This comes to our mind That this is my planning Now along with that planning I also know how much cost I can give How much time I have Means in that I have kept my idea in my mind Now what will I do? I will call Or I am obviously online Now a days on social media In many places Marketing is also available somewhere So I can put somewhere there That these things are my requirement So tell me brother Who has such a company Or if a person is working on it, then tell me So means multiple service providers Obviously they will pitch me They will call me So there will be the first phase planning And then what will they do? I will ask them for quotations etc. Yes tell me how much cost will it take I will tell them all these things So here you can say verbally That communication will run here Informal or formal kind of communication can run It depends that if it is a very big project Then obviously formal will be more If it is a limited or small project Then informal kind of communication can also run And after that when I told everything Then comes the phase of defining or analysis Now the idea came in the mind of the person The idea came in the mind of the service provider That this is the requirement of the customer Now he will share that requirement with his team After sharing with the team He will put an estimation That I will keep this much cost or this much price I will have to put so much staff The estimation work that comes Kokomo, line of code, function point All that funda comes at this point That he will do all the analysis On the basis of that analysis He will tell that my cost is this much I will take so many charges I will take so much time Then the customer will tell That I can give this much money Or I have to work in this much time So he will do the negotiation somewhere Now after doing this negotiation Here comes your proper documentation That is called your SRS document It comes here in this phase When they have a conversation Verbal communication and all this happened But at the end I want in return So in return we got him a formal document That these will be the modules Each and everything he told But it does not mean that The customer's work is over here Now the customer can't do any other changes The customer can make changes later But what happens is that The customer tells something first And then he keeps doing those changes again and again So somewhere in this loop Will be stuck Here only the customer and service provider Will be stuck So somewhere 70% you can say 60 to 70% idea you deliver It got stuck in his mind Now you have to add any changes in it You have to make changes You have to do it according to the time So this SRS document work is done After that comes the designing phase What do we have in the designing phase? Now there is no major role of the customer in this The major role of the service provider is In the designing phase, your cohesion coupling comes What are the functions How are the modules What cohesion and coupling will be in between them Apart from this, if we talk about DFDs etc If you make any project in your university college Then you must have used DFDs, UML somewhere So it comes in the designing phase Now if I talk about the real life example in the designing phase You will get a lot in theory If I talk about real life examples So somewhere there can also be That you can tell the design at your end That I want this designing I want this front end, I want this landing page You told each and everything Maybe you took 3-4 different websites You told them that Yes, I need this kind of work You can bring a little more advancement in this Similarly, the service provider also told you That we will design in this way These are the phases Each and everything came in the designing phase Now this designing phase It helps who? Coding and implementation part Because it is not like that The SRS document that was talked about directly They started coding it In the designing phase, a whole layout is prepared That I have to make things in this way And these are my platforms Each and everything They made a layout in the designing phase Like before making a house, we make a map From the architect, that comes in the designing phase Or if we talk about DBMS Like ER modeling So it comes in the designing phase Now what we will do later We will put it in the implementation phase We will put it in the coding phase Which technology are you using on the backend Which language are you using All this comes here So according to the service provider Using the latest technology Somewhere or the other This coding and implementation part will be done Then testing Very important phase Because whatever your project is It's not like the project is deployed We launched it in the market So it will be hit And whatever we want, everything will be running No, when the product actually comes in the market Then it is actually found What is the problem in it Because when it comes in the hands of the customer And the customer will give it to his users So users tell on a daily basis That actually these changes are right This thing is missed in it So somewhere the testing phase There is a lot of testing Unit testing, integration testing So there are different levels So apart from this, system testing, alpha beta If we talk about the types of testing Then white box testing comes So these different things come here Then if we talk about deployment Okay, your product is delivered Testing will be done It was deployed properly And along with that, you also get maintenance somewhere In maintenance, technical support comes If I talk about the real life example So they give you like technical support They give you 3 months time After delivering, they will give you the whole demo That it works like this You tell your users how to log in Each and everything will tell you And they will also give 3-4 months time Whatever changes you have to make in these 3-4 months You do it And after that if you have to do something Then somewhere on the basis of that There are some charges Those charges can be on a yearly basis It can also be on a monthly basis So the maintenance fund comes Then what happens in actual This whole cycle is complete So if we talk here So if you ask anywhere Whether in college, university exam Somewhere in the interview So I am actually feeling from my experience That yes, in real life It is really important Because we think this is the part of the theory Maybe you still think this is the part of the theory But later on when you In a way, you will work in a software company Or as a startup or entrepreneur You will feel then That this thing is very important It tells you how to work in a systematic way Or how to get your employees to work Or the company with which you have tied up How to give them input How to keep meetings with them How to properly develop your platform, website, app, each and everything So this whole fund This is actually called the SDLC software development life cycle Now if we talk about it from old times Many different models come Like we are the waterfall model The most important is the waterfall model Which also has iterative waterfall Or if we talk about your traditional waterfall model Or there is a prototype There is a spiral model, there is a rad There is a V model There is agile, latest technology Many different models come in it Again that is also a theoretical part But I am telling you the scenario How do we implement it How is its importance in real life Thank you"
+}

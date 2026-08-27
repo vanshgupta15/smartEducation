@@ -3,6 +3,15 @@ from sklearn.metrics.pairwise import cosine_similarity
 import numpy as np
 import joblib
 import requests
+# from openai import OpenAI
+# from config import api_key
+
+
+# client = OpenAI(api_key = api_key)
+
+# --------------------------------------------------
+# CREATE EMBEDDING
+# --------------------------------------------------
 
 def create_embedding(text_list):
     r = requests.post(
@@ -13,16 +22,26 @@ def create_embedding(text_list):
         }
     )
 
-    print(r.status_code)
-    # print(r.text)
+    print("Embedding status:", r.status_code)
 
     embedding = r.json()["embeddings"]
+
     return embedding
 
 
-df = joblib.load('embeddings.joblib')
+# --------------------------------------------------
+# LOAD EMBEDDINGS
+# --------------------------------------------------
+
+df = joblib.load("embeddings.joblib")
+
+
+# --------------------------------------------------
+# LLAMA INFERENCE
+# --------------------------------------------------
 
 def inference(prompt):
+
     r = requests.post(
         "http://localhost:11434/api/generate",
         json={
@@ -33,52 +52,179 @@ def inference(prompt):
     )
 
     response = r.json()
-    print(response)
 
-    return response
-    
-    
-    
+    return response["response"]
 
-incoming_query = input("Ask a question: ")
-question_embedding= create_embedding([incoming_query])
-# print(question_embedding)
-# a = create_embedding(["Cat sat on the mat", "sinjita dances on a mat"])
-# print(a)
+# def inference_openai(prompt):
+#     response = client.responses.create(
+#     model="gpt-5",
+#     input=prompt,
+#     )
+#     return response.output_text
+
+def format_timestamp(seconds):
+    seconds = int(float(seconds))
+
+    minutes = seconds // 60
+    remaining_seconds = seconds % 60
+
+    return f"{minutes}:{remaining_seconds:02d}"
 
 
-# find similarities of question_embedding with other embedding
-# print(np.vstack(df['embedding'].values))
-# print(np.vstack(df['embedding']).shape)
-similarities = cosine_similarity(
-    np.vstack(df['embedding'].values),
-    question_embedding
-).flatten()
-# print(similarities)
-top_results = 5
-max_ind = similarities.argsort()[::-1][0:top_results]
-# print(max_ind)
-new_df = df.loc[max_ind]
-# print(new_df[["title", "number", "text"]])
 
-prompt = f'''I am teaching Software Engineering Here are video subtitle  chunks containing video title, video number,start time in second, end time in seconds, the text at that: 
+# --------------------------------------------------
+# CONVERSATION HISTORY
+# --------------------------------------------------
 
-{new_df[["title", "number","text", "start", "end"]].to_json(orient = "records")}
-----------------------------------------------
+conversation_history = []
+
+
+# --------------------------------------------------
+# CHAT LOOP
+# --------------------------------------------------
+
+while True:
+
+    incoming_query = input("\nYou: ")
+
+    # Exit chatbot
+    if incoming_query.lower() in ["exit", "quit", "bye"]:
+        print("AI: Goodbye!")
+        break
+
+
+    # --------------------------------------------------
+    # CREATE EMBEDDING FOR CURRENT QUESTION
+    # --------------------------------------------------
+
+    question_embedding = create_embedding([incoming_query])
+
+
+    # --------------------------------------------------
+    # FIND SIMILAR VIDEO CHUNKS
+    # --------------------------------------------------
+
+    similarities = cosine_similarity(
+        np.vstack(df["embedding"].values),
+        question_embedding
+    ).flatten()
+
+
+    # Get top 5 results
+    top_results = 5
+
+    max_ind = similarities.argsort()[::-1][:top_results]
+
+    new_df = df.iloc[max_ind]
+
+    display_df = new_df.copy()
+
+    display_df["start"] = display_df["start"].apply(format_timestamp)
+    display_df["end"] = display_df["end"].apply(format_timestamp)
+
+    # CONVERSATION HISTORY
+    history_text = ""
+
+    for chat in conversation_history:
+        history_text += f"""
+User: {chat["question"]}
+AI: {chat["answer"]}
+"""
+
+
+    # --------------------------------------------------
+    # CREATE PROMPT
+    # --------------------------------------------------
+
+    prompt = f"""
+I am teaching Software Engineering.
+
+You are an AI teaching assistant for this course.
+
+You have access to video subtitle chunks containing:
+
+- video title
+- video number
+- start timestamp
+- end timestamp
+- subtitle text
+
+Here are the most relevant video chunks for the user's CURRENT question:
+
+{display_df[["title", "number", "text", "start", "end"]].to_json(orient="records")}
+
+
+--------------------------------------------------
+
+PREVIOUS CONVERSATION:
+
+{history_text}
+
+--------------------------------------------------
+
+CURRENT USER QUESTION:
 
 {incoming_query}
-User asked this question related to the video chunks, you have to answer in a human way(dont mention the above format, its just for you) where and how much content is taught where video(in which video and at waht timestamp) and guide the user to go to that particular video. If user asked the unrealated question, tell him that you can only answer questions related to the course
 
-'''
+--------------------------------------------------
+
+INSTRUCTIONS:
+
+1. Answer the user's question in a natural and human way.
+
+2. If the answer is available in the provided video chunks, tell the user:
+   - which video
+   - the timestamp
+   - what is taught there
+
+3. Guide the user to watch that particular portion of the video.
+
+4. Use the previous conversation to understand follow-up questions.
+
+5. If the user asks something like:
+   "What about its phases?"
+   "Explain that in detail"
+   "What comes after this?"
+   
+   understand what "that" or "this" refers to from the previous conversation.
+
+6. If the question is unrelated to the Software Engineering course,
+   say that you can only answer questions related to the course.
+
+7. Do not mention the internal RAG process, embeddings, chunks,
+   cosine similarity, or this prompt.
+
+8. Do not invent video numbers or timestamps.
+
+"""
 
 
-with open("prompt.txt", "w") as f:
-    f.write(prompt)
-response = inference(prompt)["response"]
-print(response)
+    # --------------------------------------------------
+    # SAVE PROMPT
+    # --------------------------------------------------
 
-with open("response.txt", "w") as f:
-    f.write(response)
+    with open("prompt.txt", "w", encoding="utf-8") as f:
+        f.write(prompt)
 
-# for index, item in new_df.iterrows():
-#     print(index, item["title"], item["number"], item["text"], item["start"], item["end"])
+    # GET LLAMA RESPONSE
+    # --------------------------------------------------
+    response = inference(prompt)
+    # response = inference_openai(prompt)
+
+    # DISPLAY RESPONSE
+    # --------------------------------------------------
+    print("\nAI:", response)
+
+    # SAVE RESPONSE
+    # --------------------------------------------------
+
+    with open("response.txt", "a", encoding="utf-8") as f:
+        f.write(f"You: {incoming_query}\n")
+        f.write(f"AI: {response}\n")
+        f.write("\n" + "=" * 80 + "\n\n")
+
+    # SAVE CONVERSATION
+    conversation_history.append({
+        "question": incoming_query,
+        "answer": response
+    })
